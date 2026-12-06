@@ -832,6 +832,324 @@
       }
     </style>
 
+    <!-- ================= DETAILING IMAGES ================= -->
+
+    <section class="eed-detailing">
+      <div class="eed-detailing-header">
+        <span>EED LAVE AUTO</span>
+        <h2>IMAGES DETAILLING</h2>
+        <p>
+          Contrairement à un lavage automobile classique, le nettoyage en
+          profondeur« Detailing » va bien au-delà de l’entretien courant. Il
+          consiste à nettoyer minutieusement, restaurer et protéger l’intérieur
+          comme l’extérieur de votre véhicule, en éliminant les saletés tenaces.
+        </p>
+      </div>
+
+      <div class="eed-detailing-grid">
+        <!-- COMPARISON 1 -->
+        <div class="eed-comparison">
+          <div class="eed-photo">
+            <span class="eed-label eed-before">BEFORE</span>
+            <img
+              src="img/SalDet1.jpeg"
+              alt="Car before detailing"
+              loading="lazy"
+            />
+          </div>
+          <div class="eed-photo">
+            <span class="eed-label eed-after">AFTER</span>
+            <img
+              src="img/cleanDet1.jpeg"
+              alt="Car after detailing"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- COMPARISON 2 -->
+        <div class="eed-comparison">
+          <div class="eed-photo">
+            <span class="eed-label eed-before">BEFORE</span>
+            <img
+              src="img/SalDet2.jpeg"
+              alt="Dirty car before detailing"
+              loading="lazy"
+            />
+          </div>
+          <div class="eed-photo">
+            <span class="eed-label eed-after">AFTER</span>
+            <img
+              src="img/cleanDet2.jpeg"
+              alt="Clean car after detailing"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- COMPARISON 3 -->
+        <div class="eed-comparison">
+          <div class="eed-photo">
+            <span class="eed-label eed-before">BEFORE</span>
+            <img
+              src="img/SalDet3.jpeg"
+              alt="Vehicle before detailing"
+              loading="lazy"
+            />
+          </div>
+          <div class="eed-photo">
+            <span class="eed-label eed-after">AFTER</span>
+            <img
+              src="img/cleanDet3.jpeg"
+              alt="Vehicle after detailing"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- COMPARISON 4 -->
+        <div class="eed-comparison">
+          <div class="eed-photo">
+            <span class="eed-label eed-before">BEFORE</span>
+            <img
+              src="img/SalDet4.jpeg"
+              alt="Vehicle before detailing"
+              loading="lazy"
+            />
+          </div>
+          <div class="eed-photo">
+            <span class="eed-label eed-after">AFTER</span>
+            <img
+              src="img/cleanDet4.jpeg"
+              alt="Vehicle after detailing"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- COMPARISON 5 -->
+        <div class="eed-comparison">
+          <div class="eed-photo">
+            <span class="eed-label eed-before">BEFORE</span>
+            <img
+              src="img/SalDet5.jpeg"
+              alt="Vehicle before detailing"
+              loading="lazy"
+            />
+          </div>
+          <div class="eed-photo">
+            <span class="eed-label eed-after">AFTER</span>
+            <img
+              src="img/cleanDet5.jpeg"
+              alt="Vehicle after detailing"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- COMPARISON 6 -->
+        <div class="eed-comparison">
+          <div class="eed-photo">
+            <span class="eed-label eed-before">BEFORE</span>
+            <img
+              src="img/SalDet6.jpeg"
+              alt="Vehicle before detailing"
+              loading="lazy"
+            />
+          </div>
+          <div class="eed-photo">
+            <span class="eed-label eed-after">AFTER</span>
+            <img
+              src="img/cleanDet6.jpeg"
+              alt="Vehicle after detailing"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      /* MAIN SECTION */
+      .eed-detailing,
+      .eed-detailing * {
+        box-sizing: border-box;
+      }
+
+      .eed-detailing {
+        width: 100%;
+        padding: 65px 5%;
+        background-color: #ffffff;
+        overflow: hidden;
+        font-family: "Barlow", sans-serif;
+      }
+
+      /* HEADER */
+      .eed-detailing-header {
+        max-width: 750px;
+        margin: 0 auto 45px;
+        text-align: center;
+      }
+
+      .eed-detailing-header span {
+        display: block;
+        color: #e63946;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        margin-bottom: 10px;
+      }
+
+      .eed-detailing-header h2 {
+        color: #222222;
+        font-size: 36px;
+        font-weight: 800;
+        margin: 0 0 18px;
+        letter-spacing: 1px;
+      }
+
+      .eed-detailing-header p {
+        color: #666666;
+        font-size: 16px;
+        line-height: 1.8;
+        margin: 0;
+      }
+
+      /* GALLERY GRID */
+      .eed-detailing-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      /* BEFORE / AFTER PAIR */
+      .eed-comparison {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        width: 100%;
+        min-width: 0;
+      }
+
+      /* INDIVIDUAL PHOTO */
+      .eed-photo {
+        position: relative;
+        width: 100%;
+        min-width: 0;
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        border-radius: 7px;
+        background: #eeeeee;
+      }
+
+      .eed-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        transition: transform 0.4s ease;
+      }
+
+      /* HOVER EFFECT */
+      @media (hover: hover) {
+        .eed-photo:hover img {
+          transform: scale(1.06);
+        }
+      }
+
+      /* LABELS */
+      .eed-label {
+        position: absolute;
+        top: 10px;
+        left: 8px;
+        z-index: 2;
+        padding: 6px 9px;
+        color: #ffffff;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        border-radius: 3px;
+      }
+
+      .eed-before {
+        background: #333333;
+      }
+
+      .eed-after {
+        background: #e63946;
+      }
+
+      /* TABLET */
+      @media screen and (max-width: 991px) {
+        .eed-detailing {
+          padding: 50px 4%;
+        }
+
+        .eed-detailing-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 18px;
+        }
+      }
+
+      /* MOBILE */
+      @media screen and (max-width: 576px) {
+        .eed-detailing {
+          padding: 40px 14px;
+        }
+
+        .eed-detailing-header {
+          margin-bottom: 28px;
+        }
+
+        .eed-detailing-header h2 {
+          font-size: 27px;
+        }
+
+        .eed-detailing-header p {
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .eed-detailing-grid {
+          grid-template-columns: 1fr;
+          gap: 18px;
+        }
+
+        .eed-comparison {
+          gap: 8px;
+        }
+
+        .eed-photo {
+          aspect-ratio: 4 / 5;
+        }
+
+        .eed-label {
+          top: 8px;
+          left: 7px;
+          padding: 5px 7px;
+          font-size: 9px;
+        }
+      }
+
+      /* VERY SMALL PHONES */
+      @media screen and (max-width: 360px) {
+        .eed-detailing {
+          padding-left: 10px;
+          padding-right: 10px;
+        }
+
+        .eed-comparison {
+          gap: 5px;
+        }
+      }
+    </style>
+
+    <!-- ================= END DETAILING IMAGES ================= -->
+
     <!-- Location Start -->
     <div class="location">
       <div class="container">
